@@ -1,1 +1,0 @@
-A00100531_ai_image_detector_app
