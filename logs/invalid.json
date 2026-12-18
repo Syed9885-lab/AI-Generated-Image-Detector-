@@ -1,0 +1,76 @@
+{
+  "rows": [
+    {
+      "case": "text file (.txt)",
+      "status": 415,
+      "error": "Only .jpg, .jpeg or .png images are accepted.",
+      "rejected": true
+    },
+    {
+      "case": "GIF file (.gif)",
+      "status": 415,
+      "error": "Only .jpg, .jpeg or .png images are accepted.",
+      "rejected": true
+    },
+    {
+      "case": "random bytes named .png",
+      "status": 415,
+      "error": "File is not a readable image (UnidentifiedImageError).",
+      "rejected": true
+    },
+    {
+      "case": "GIF bytes renamed .png",
+      "status": 415,
+      "error": "Unsupported image format GIF.",
+      "rejected": true
+    },
+    {
+      "case": "PDF bytes renamed .jpg",
+      "status": 415,
+      "error": "File is not a readable image (UnidentifiedImageError).",
+      "rejected": true
+    },
+    {
+      "case": "zero-byte upload",
+      "status": 400,
+      "error": "Uploaded file is empty (zero bytes).",
+      "rejected": true
+    },
+    {
+      "case": "truncated JPEG",
+      "status": 415,
+      "error": "File is not a readable image (OSError).",
+      "rejected": true
+    },
+    {
+      "case": "image too small (4x4)",
+      "status": 422,
+      "error": "Image too small (4x4); minimum side is 8 px.",
+      "rejected": true
+    },
+    {
+      "case": "file over 10 MB",
+      "status": 413,
+      "error": "File larger than 10 MB.",
+      "rejected": true
+    },
+    {
+      "case": "missing file field",
+      "status": 400,
+      "error": "No file uploaded. Send multipart field 'file'.",
+      "rejected": true
+    },
+    {
+      "case": "wrong field name",
+      "status": 400,
+      "error": "No file uploaded. Send multipart field 'file'.",
+      "rejected": true
+    },
+    {
+      "case": "JSON body instead of upload",
+      "status": 400,
+      "error": "No file uploaded. Send multipart field 'file'.",
+      "rejected": true
+    }
+  ]
+}

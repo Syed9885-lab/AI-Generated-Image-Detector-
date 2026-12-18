@@ -1,0 +1,149 @@
+{
+  "source": "6 external images (Kaggle 'Shoes Dataset: Real and AI-Generated Images', MIT; Midjourney vs real photos), 8 CIFAKE official test images (sealed in Milestone 2), 2 transformed variants",
+  "rows": [
+    {
+      "image": "fake__shoe_roltceuvdml.jpg",
+      "group": "external (Midjourney/real shoes)",
+      "true_label": "FAKE",
+      "p_synthetic": 0.6513732075691223,
+      "label": "FAKE",
+      "correct": true,
+      "cpu_latency_ms": 1.609
+    },
+    {
+      "image": "fake__shoe_scctwbllnjv.jpg",
+      "group": "external (Midjourney/real shoes)",
+      "true_label": "FAKE",
+      "p_synthetic": 0.31670081615448,
+      "label": "REAL",
+      "correct": false,
+      "cpu_latency_ms": 1.572
+    },
+    {
+      "image": "fake__shoe_tnxckxjjbck.jpg",
+      "group": "external (Midjourney/real shoes)",
+      "true_label": "FAKE",
+      "p_synthetic": 0.9075750112533569,
+      "label": "FAKE",
+      "correct": true,
+      "cpu_latency_ms": 1.385
+    },
+    {
+      "image": "real__shoe_adidas_56_2024-03-21 00-21-17.jpg",
+      "group": "external (Midjourney/real shoes)",
+      "true_label": "REAL",
+      "p_synthetic": 0.016823982819914818,
+      "label": "REAL",
+      "correct": true,
+      "cpu_latency_ms": 1.467
+    },
+    {
+      "image": "real__shoe_converse_062_train_2024-03-21-00-21-22.jpg",
+      "group": "external (Midjourney/real shoes)",
+      "true_label": "REAL",
+      "p_synthetic": 0.9350957870483398,
+      "label": "FAKE",
+      "correct": false,
+      "cpu_latency_ms": 1.611
+    },
+    {
+      "image": "real__shoe_nike_20_2024-03-21 00-21-13.jpg",
+      "group": "external (Midjourney/real shoes)",
+      "true_label": "REAL",
+      "p_synthetic": 0.0009553440031595528,
+      "label": "REAL",
+      "correct": true,
+      "cpu_latency_ms": 1.257
+    },
+    {
+      "image": "fake__204 (7).jpg",
+      "group": "CIFAKE official test",
+      "true_label": "FAKE",
+      "p_synthetic": 0.9913769960403442,
+      "label": "FAKE",
+      "correct": true,
+      "cpu_latency_ms": 0.908
+    },
+    {
+      "image": "fake__237 (3).jpg",
+      "group": "CIFAKE official test",
+      "true_label": "FAKE",
+      "p_synthetic": 0.4707472324371338,
+      "label": "REAL",
+      "correct": false,
+      "cpu_latency_ms": 0.893
+    },
+    {
+      "image": "fake__638 (2).jpg",
+      "group": "CIFAKE official test",
+      "true_label": "FAKE",
+      "p_synthetic": 0.9652904868125916,
+      "label": "FAKE",
+      "correct": true,
+      "cpu_latency_ms": 0.947
+    },
+    {
+      "image": "fake__889.jpg",
+      "group": "CIFAKE official test",
+      "true_label": "FAKE",
+      "p_synthetic": 0.9842545986175537,
+      "label": "FAKE",
+      "correct": true,
+      "cpu_latency_ms": 0.995
+    },
+    {
+      "image": "real__0079 (2).jpg",
+      "group": "CIFAKE official test",
+      "true_label": "REAL",
+      "p_synthetic": 0.3020900785923004,
+      "label": "REAL",
+      "correct": true,
+      "cpu_latency_ms": 0.934
+    },
+    {
+      "image": "real__0247 (2).jpg",
+      "group": "CIFAKE official test",
+      "true_label": "REAL",
+      "p_synthetic": 0.2975371778011322,
+      "label": "REAL",
+      "correct": true,
+      "cpu_latency_ms": 0.914
+    },
+    {
+      "image": "real__0530 (6).jpg",
+      "group": "CIFAKE official test",
+      "true_label": "REAL",
+      "p_synthetic": 0.02330467477440834,
+      "label": "REAL",
+      "correct": true,
+      "cpu_latency_ms": 0.976
+    },
+    {
+      "image": "real__0646 (9).jpg",
+      "group": "CIFAKE official test",
+      "true_label": "REAL",
+      "p_synthetic": 0.09632512927055359,
+      "label": "REAL",
+      "correct": true,
+      "cpu_latency_ms": 0.948
+    },
+    {
+      "image": "fake__204 (7)_upscaled256.png",
+      "group": "CIFAKE test, transformed",
+      "true_label": "FAKE",
+      "p_synthetic": 0.2450515180826187,
+      "label": "REAL",
+      "correct": false,
+      "cpu_latency_ms": 2.475
+    },
+    {
+      "image": "real__0646 (9)_jpeg_q60.jpg",
+      "group": "CIFAKE test, transformed",
+      "true_label": "REAL",
+      "p_synthetic": 0.11661513894796371,
+      "label": "REAL",
+      "correct": true,
+      "cpu_latency_ms": 0.976
+    }
+  ]
+}

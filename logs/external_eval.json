@@ -1,0 +1,12 @@
+{
+  "dataset": "shoes",
+  "n": 2181,
+  "n_real": 825,
+  "n_fake": 1356,
+  "accuracy": 0.661164603392939,
+  "auroc": 0.829475283811567,
+  "real_flagged_fake_rate": 0.1684848484848485,
+  "fake_recall": 0.5575221238938053,
+  "mean_p_synthetic_real": 0.18189627388196777,
+  "mean_p_synthetic_fake": 0.5450180113958356
+}
